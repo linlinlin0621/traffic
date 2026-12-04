@@ -215,7 +215,7 @@ const SIGNS_CATALOG = [
     meaning: "附設於禁制標誌（如禁止左轉、禁止停車）下方，說明該管制僅在標示之特定時段生效。",
     usage: "白底黑邊黑字長方形附牌，非管制時段內車輛即可依一般規定通行或停放。",
     lawRef: "設置規則第 128 條",
-    svg: `<svg viewBox="0 0 100 100"><rect x="10" y="28" width="80" height="44" rx="6" fill="#FFFFFF" stroke="#111827" stroke-width="4"/><text x="50" y="48" text-anchor="middle" fill="#111827" font-size="13" font-weight="900">07:00-09:00</text><text x="50" y="64" text-anchor="middle" fill="#DC2626" font-size="12" font-weight="900">例假日除外</text></svg>`
+    svg: `<svg viewBox="0 0 120 100"><rect x="4" y="24" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#111827" stroke-width="4"/><text x="60" y="47" text-anchor="middle" fill="#111827" font-size="14" font-weight="900">07:00-09:00</text><text x="60" y="66" text-anchor="middle" fill="#DC2626" font-size="13" font-weight="900">例假日除外</text></svg>`
   },
   {
     id: "sign_aux_distance", vehicles: ["scooter", "car"], category: "auxiliary", categoryName: "輔助標誌",
@@ -223,7 +223,7 @@ const SIGNS_CATALOG = [
     meaning: "附設於警告或指示標誌下方，告示駕駛人距離前方危險路段或設施還有多少公尺。",
     usage: "幫助駕駛人預估減速距離（例如配合「道路施工」或「當心行人」標誌使用）。",
     lawRef: "設置規則第 127 條",
-    svg: `<svg viewBox="0 0 100 100"><rect x="14" y="30" width="72" height="40" rx="6" fill="#FFFFFF" stroke="#111827" stroke-width="4"/><text x="50" y="56" text-anchor="middle" fill="#111827" font-size="20" font-weight="900">前方 200M</text></svg>`
+    svg: `<svg viewBox="0 0 132 100"><rect x="4" y="25" width="124" height="50" rx="8" fill="#FFFFFF" stroke="#111827" stroke-width="4"/><text x="66" y="57" text-anchor="middle" fill="#111827" font-size="20" font-weight="900">前方 200M</text></svg>`
   },
   {
     id: "sign_aux_tow", vehicles: ["scooter", "car"], category: "auxiliary", categoryName: "輔助標誌",
@@ -231,7 +231,7 @@ const SIGNS_CATALOG = [
     meaning: "附設於禁止停車或禁止臨時停車標誌下方，警告違規停放車輛將依法拖吊移置。",
     usage: "提醒駕駛人切勿心存僥倖違規停車，以免遭開單並拖吊。",
     lawRef: "設置規則第 129 條",
-    svg: `<svg viewBox="0 0 100 100"><rect x="12" y="28" width="76" height="44" rx="6" fill="#FFFFFF" stroke="#111827" stroke-width="4"/><text x="50" y="48" text-anchor="middle" fill="#DC2626" font-size="14" font-weight="900">違規停車</text><text x="50" y="65" text-anchor="middle" fill="#111827" font-size="14" font-weight="900">依法拖吊</text></svg>`
+    svg: `<svg viewBox="0 0 120 100"><rect x="4" y="24" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#111827" stroke-width="4"/><text x="60" y="47" text-anchor="middle" fill="#DC2626" font-size="15" font-weight="900">違規停車</text><text x="60" y="67" text-anchor="middle" fill="#111827" font-size="15" font-weight="900">依法拖吊</text></svg>`
   }
 ];
 
