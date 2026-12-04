@@ -1873,6 +1873,26 @@ function initApp() {
     }
   });
 
+  // 遊戲風格全螢幕封面：「進入網站」與點擊左上角 Logo 返回封面
+  const gameCover = document.getElementById("gameCoverOverlay");
+  const enterSiteBtn = document.getElementById("enterSiteBtn");
+  const openCoverBrandBtn = document.getElementById("openCoverBrandBtn");
+
+  if (enterSiteBtn && gameCover) {
+    enterSiteBtn.addEventListener("click", () => {
+      spawnCelebrationParticles(enterSiteBtn);
+      gameCover.classList.add("is-hidden");
+      navigateTo("signs");
+    });
+  }
+
+  if (openCoverBrandBtn && gameCover) {
+    openCoverBrandBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      gameCover.classList.remove("is-hidden");
+    });
+  }
+
   const scorePill = document.getElementById("navScorePill");
   if (scorePill) {
     scorePill.addEventListener("click", () => {
