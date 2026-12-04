@@ -12,9 +12,23 @@
 <body>
   <!-- ==================== 遊戲風格全螢幕封面 ==================== -->
   <div id="gameCoverOverlay" class="game-cover-overlay" role="dialog" aria-modal="true" aria-label="駕照別忘光遊戲封面">
-    <!-- 獨立右上角微笑太陽（永遠完整顯示不被裁切） -->
+    <!-- 獨立天空雲朵與微笑太陽（使用百分比定位，任何螢幕尺寸都完整顯示不被裁切） -->
+    <div class="cover-cloud-left anim-cloud-drift" aria-hidden="true">
+      <svg viewBox="0 0 210 105" width="185" height="92">
+        <path d="M48 92 C23 92 10 67 30 51 C34 21 76 13 96 33 C116 9 166 17 170 51 C194 55 198 92 166 92 Z"
+              fill="#FFFFFF" stroke="#111827" stroke-width="5" stroke-linejoin="round" />
+      </svg>
+    </div>
+
+    <div class="cover-cloud-right anim-cloud-drift-slow" aria-hidden="true">
+      <svg viewBox="0 0 190 95" width="165" height="82">
+        <path d="M40 82 C20 82 12 62 30 50 C36 26 72 22 86 40 C104 22 142 30 146 54 C164 60 160 82 138 82 Z"
+              fill="#FFFFFF" stroke="#111827" stroke-width="5" stroke-linejoin="round" />
+      </svg>
+    </div>
+
     <div class="cover-sun-widget" aria-hidden="true">
-      <svg viewBox="0 0 140 140" width="118" height="118">
+      <svg viewBox="0 0 140 140" width="114" height="114">
         <g transform="translate(70, 70)">
           <g class="anim-sun-spin">
             <circle cx="0" cy="0" r="42" fill="#FED90F" stroke="#111827" stroke-width="4.5"/>
@@ -40,12 +54,6 @@
     <svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMax slice" class="cover-bg-svg" aria-hidden="true">
       <!-- 藍天背景 -->
       <rect width="1200" height="720" fill="#7CC4FA" />
-
-      <!-- 可愛蓬鬆白雲（位於天空兩側，不遮擋中央標語） -->
-      <g fill="#FFFFFF" stroke="#111827" stroke-width="5" stroke-linejoin="round" class="anim-cloud-drift">
-        <path d="M75 165 C50 165 37 140 57 124 C61 94 103 86 123 106 C143 82 193 90 197 124 C221 128 225 165 193 165 Z" />
-        <path d="M935 195 C915 195 907 175 925 163 C931 139 967 135 981 153 C999 135 1037 143 1041 167 C1059 173 1055 195 1033 195 Z" />
-      </g>
 
       <!-- 左側街邊可愛建築 -->
       <g stroke="#111827" stroke-width="5" stroke-linejoin="round">
@@ -97,11 +105,15 @@
         <rect x="675" y="584" width="26" height="124" rx="4" />
       </g>
 
-      <!-- 雙黃實線 -->
-      <rect x="0" y="638" width="430" height="7" fill="#FED90F" stroke="#111827" stroke-width="2" />
-      <rect x="0" y="651" width="430" height="7" fill="#FED90F" stroke="#111827" stroke-width="2" />
-      <rect x="730" y="638" width="470" height="7" fill="#FED90F" stroke="#111827" stroke-width="2" />
-      <rect x="730" y="651" width="470" height="7" fill="#FED90F" stroke="#111827" stroke-width="2" />
+      <!-- 雙黃實線（分隔對向車道：上方往左、下方靠右往右行駛） -->
+      <rect x="0" y="616" width="430" height="6" fill="#FED90F" stroke="#111827" stroke-width="1.8" />
+      <rect x="0" y="626" width="430" height="6" fill="#FED90F" stroke="#111827" stroke-width="1.8" />
+      <rect x="730" y="616" width="470" height="6" fill="#FED90F" stroke="#111827" stroke-width="1.8" />
+      <rect x="730" y="626" width="470" height="6" fill="#FED90F" stroke="#111827" stroke-width="1.8" />
+
+      <!-- 下方右側順向車道白色虛線（內側快車道／外側機車優先道） -->
+      <line x1="0" y1="674" x2="430" y2="674" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="28 22" opacity="0.85" />
+      <line x1="730" y1="674" x2="1200" y2="674" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="28 22" opacity="0.85" />
 
       <!-- 卡通三色紅綠燈 -->
       <g stroke="#111827" stroke-width="4.5">
@@ -121,7 +133,23 @@
         <path d="M777 395 L777 412 M766 402 L788 402 M777 412 L768 423 M777 412 L786 423" stroke="#111827" stroke-width="4.5" stroke-linecap="round" />
       </g>
 
-      <!-- 台灣黃色Q版街車檔車（上車道向右循環行駛） -->
+      <!-- 粉紅可愛圓潤轎車（雙黃線下方靠右順向車道，向右循環行駛） -->
+      <g class="drive-car-loop">
+        <g class="anim-vehicle-idle" stroke="#111827" stroke-width="3.2" stroke-linejoin="round">
+          <path d="M24 23 C28 6, 40 4, 62 4 C84 4, 94 6, 100 23 Z" fill="#FF9ECE" />
+          <rect x="42" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
+          <rect x="66" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
+          <circle cx="75" cy="16" r="5.5" fill="#FED90F" stroke-width="1.8" />
+          <rect x="8" y="20" width="110" height="29" rx="13" fill="#FF7EB6" />
+          <rect x="109" y="26" width="8" height="8" rx="3" fill="#FED90F" stroke-width="1.8" />
+          <circle cx="32" cy="49" r="11" fill="#1E293B" />
+          <circle cx="32" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
+          <circle cx="94" cy="49" r="11" fill="#1E293B" />
+          <circle cx="94" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
+        </g>
+      </g>
+
+      <!-- 台灣黃色Q版街車檔車（雙黃線下方最外側順向車道，向右循環行駛） -->
       <g class="drive-moto-loop">
         <g class="anim-moto-idle" stroke="#111827" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
           <path d="M52 48 L36 53 L10 43 L13 38 L37 47 L53 43 Z" fill="#94A3B8" />
@@ -151,32 +179,14 @@
           <path d="M55 3 L61 4 L60 9 L54 8 Z" fill="#BAE6FD" stroke-width="2" />
         </g>
       </g>
-
-      <!-- 粉紅可愛圓潤轎車（下車道向右循環行駛） -->
-      <g class="drive-car-loop">
-        <g class="anim-vehicle-idle" stroke="#111827" stroke-width="3.2" stroke-linejoin="round">
-          <path d="M24 23 C28 6, 40 4, 62 4 C84 4, 94 6, 100 23 Z" fill="#FF9ECE" />
-          <rect x="42" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
-          <rect x="66" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
-          <circle cx="75" cy="16" r="5.5" fill="#FED90F" stroke-width="1.8" />
-          <rect x="8" y="20" width="110" height="29" rx="13" fill="#FF7EB6" />
-          <rect x="109" y="26" width="8" height="8" rx="3" fill="#FED90F" stroke-width="1.8" />
-          <circle cx="32" cy="49" r="11" fill="#1E293B" />
-          <circle cx="32" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
-          <circle cx="94" cy="49" r="11" fill="#1E293B" />
-          <circle cx="94" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
-        </g>
-      </g>
     </svg>
 
-    <!-- 藍色天空區域：只保留指定標語與「進入網站」按鈕 -->
+    <!-- 藍色天空區域：直接放置指定文字與「進入網站」按鈕（無白色底框） -->
     <div class="cover-sky-header">
-      <div class="cover-sky-card">
-        <h1 class="cover-slogan">
-          我不當三寶，<br />
-          <span class="slogan-highlight">交通規則、號誌</span>通通記心上！
-        </h1>
-      </div>
+      <h1 class="cover-slogan">
+        <span class="slogan-line-top">我不當三寶，</span><br />
+        <span class="slogan-line-bottom">交通規則通通記心上！</span>
+      </h1>
 
       <button type="button" class="btn btn-pink cover-enter-btn" id="enterSiteBtn" onclick="window.enterMainSite()">
         🚀 進入網站
