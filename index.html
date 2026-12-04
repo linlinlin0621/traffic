@@ -10,10 +10,186 @@
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
+  <!-- ==================== 遊戲風格全螢幕封面 ==================== -->
+  <div id="gameCoverOverlay" class="game-cover-overlay" role="dialog" aria-modal="true" aria-label="駕照別忘光遊戲封面">
+    <!-- 全畫面春田鎮街道背景插畫 -->
+    <svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMax slice" class="cover-bg-svg" aria-hidden="true">
+      <!-- 藍天背景 -->
+      <rect width="1200" height="720" fill="#7CC4FA" />
+
+      <!-- 微笑太陽 -->
+      <g transform="translate(1070, 105)">
+        <g class="anim-sun-spin">
+          <circle cx="0" cy="0" r="46" fill="#FED90F" stroke="#111827" stroke-width="5"/>
+          <line x1="0" y1="-64" x2="0" y2="-54" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+          <line x1="0" y1="54" x2="0" y2="64" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+          <line x1="-64" y1="0" x2="-54" y2="0" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+          <line x1="54" y1="0" x2="64" y2="0" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+          <line x1="-45" y1="-45" x2="-38" y2="-38" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+          <line x1="38" y1="38" x2="45" y2="45" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+          <line x1="45" y1="-45" x2="38" y2="-38" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+          <line x1="-38" y1="38" x2="-45" y2="45" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <circle cx="-13" cy="-6" r="4.5" fill="#111827"/>
+        <circle cx="13" cy="-6" r="4.5" fill="#111827"/>
+        <path d="M-11 9 Q0 19 11 9" fill="none" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="-21" cy="5" r="5.5" fill="#FF7EB6" opacity="0.85"/>
+        <circle cx="21" cy="5" r="5.5" fill="#FF7EB6" opacity="0.85"/>
+      </g>
+
+      <!-- 可愛蓬鬆白雲 -->
+      <g fill="#FFFFFF" stroke="#111827" stroke-width="5" stroke-linejoin="round" class="anim-cloud-drift">
+        <path d="M110 135 C85 135 72 110 92 94 C96 64 138 56 158 76 C178 52 228 60 232 94 C256 98 260 135 228 135 Z" />
+        <path d="M770 110 C750 110 742 90 760 78 C766 54 802 50 816 68 C834 50 872 58 876 82 C894 88 890 110 868 110 Z" />
+      </g>
+
+      <!-- 左側街邊可愛建築 -->
+      <g stroke="#111827" stroke-width="5" stroke-linejoin="round">
+        <rect x="40" y="340" width="130" height="190" rx="12" fill="#FF9ECE" />
+        <rect x="64" y="368" width="30" height="34" rx="6" fill="#FEF08A" />
+        <rect x="114" y="368" width="30" height="34" rx="6" fill="#BAE6FD" />
+        <rect x="64" y="422" width="30" height="34" rx="6" fill="#BAE6FD" />
+        <rect x="114" y="422" width="30" height="34" rx="6" fill="#FEF08A" />
+
+        <rect x="170" y="295" width="115" height="235" rx="12" fill="#FED90F" />
+        <rect x="194" y="325" width="26" height="30" rx="5" fill="#FFFFFF" />
+        <rect x="236" y="325" width="26" height="30" rx="5" fill="#FFFFFF" />
+        <rect x="194" y="378" width="26" height="30" rx="5" fill="#FFFFFF" />
+        <rect x="236" y="378" width="26" height="30" rx="5" fill="#FFFFFF" />
+
+        <!-- 右側可愛甜甜圈屋頂招牌店 -->
+        <rect x="850" y="320" width="145" height="210" rx="14" fill="#6EE7B7" />
+        <rect x="876" y="355" width="34" height="34" rx="6" fill="#FEF08A" />
+        <rect x="932" y="355" width="34" height="34" rx="6" fill="#FFFFFF" />
+        <g transform="translate(922, 262)">
+          <g class="anim-donut-bob">
+            <circle cx="0" cy="0" r="48" fill="#FBBF24" />
+            <path d="M-40 -6 C-38 -35, 38 -35, 40 -6 C40 6, 33 8, 27 2 C21 -4, 15 10, 7 8 C0 6, -4 -2, -11 6 C-19 11, -26 0, -31 4 C-37 8, -40 4, -40 -6 Z" fill="#FF7EB6" />
+            <circle cx="0" cy="0" r="15" fill="#7CC4FA" />
+            <path d="M-25 -22 Q-13 -31 0 -29" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="-17" cy="-11" r="3.5" fill="#111827" stroke="none"/>
+            <circle cx="17" cy="-11" r="3.5" fill="#111827" stroke="none"/>
+          </g>
+        </g>
+
+        <rect x="995" y="370" width="130" height="160" rx="12" fill="#FDBA74" />
+        <rect x="1028" y="402" width="60" height="42" rx="6" fill="#FFFFFF" />
+      </g>
+
+      <!-- 綠草地與人行道 -->
+      <rect x="0" y="526" width="1200" height="26" fill="#4ADE80" stroke="#111827" stroke-width="5" />
+      <rect x="0" y="550" width="1200" height="22" fill="#E2E8F0" stroke="#111827" stroke-width="5" />
+
+      <!-- 柏油大馬路 -->
+      <rect x="0" y="572" width="1200" height="148" fill="#334155" stroke="#111827" stroke-width="5" />
+
+      <!-- 停止線與枕木紋斑馬線 -->
+      <rect x="455" y="578" width="16" height="136" fill="#FFFFFF" stroke="#111827" stroke-width="3.5" />
+      <g fill="#FFFFFF" stroke="#111827" stroke-width="3.5">
+        <rect x="495" y="584" width="26" height="124" rx="4" />
+        <rect x="540" y="584" width="26" height="124" rx="4" />
+        <rect x="585" y="584" width="26" height="124" rx="4" />
+        <rect x="630" y="584" width="26" height="124" rx="4" />
+        <rect x="675" y="584" width="26" height="124" rx="4" />
+      </g>
+
+      <!-- 雙黃實線 -->
+      <rect x="0" y="638" width="430" height="7" fill="#FED90F" stroke="#111827" stroke-width="2" />
+      <rect x="0" y="651" width="430" height="7" fill="#FED90F" stroke="#111827" stroke-width="2" />
+      <rect x="730" y="638" width="470" height="7" fill="#FED90F" stroke="#111827" stroke-width="2" />
+      <rect x="730" y="651" width="470" height="7" fill="#FED90F" stroke="#111827" stroke-width="2" />
+
+      <!-- 卡通三色紅綠燈 -->
+      <g stroke="#111827" stroke-width="4.5">
+        <rect x="415" y="345" width="12" height="205" fill="#94A3B8" />
+        <rect x="392" y="305" width="58" height="136" rx="20" fill="#FED90F" />
+        <circle cx="421" cy="336" r="14" fill="#EF4444" class="hero-tl-red" />
+        <circle cx="421" cy="373" r="14" fill="#FACC15" class="hero-tl-yellow" />
+        <circle cx="421" cy="410" r="14" fill="#22C55E" class="hero-tl-green" />
+      </g>
+
+      <!-- 台灣當心行人警告標誌 -->
+      <g stroke="#111827" stroke-width="4.5" stroke-linejoin="round">
+        <rect x="772" y="420" width="10" height="130" fill="#94A3B8" />
+        <polygon points="777,348 825,428 729,428" fill="#FFFFFF" stroke="#DC2626" stroke-width="8" />
+        <polygon points="777,343 830,431 724,431" fill="none" stroke="#111827" stroke-width="3.5" />
+        <circle cx="777" cy="388" r="6" fill="#111827" stroke="none" />
+        <path d="M777 395 L777 412 M766 402 L788 402 M777 412 L768 423 M777 412 L786 423" stroke="#111827" stroke-width="4.5" stroke-linecap="round" />
+      </g>
+
+      <!-- 左側粉紅可愛圓潤轎車（放大版） -->
+      <g transform="translate(150, 520) scale(1.55)">
+        <g class="anim-vehicle-idle" stroke="#111827" stroke-width="3.2" stroke-linejoin="round">
+          <path d="M24 23 C28 6, 40 4, 62 4 C84 4, 94 6, 100 23 Z" fill="#FF9ECE" />
+          <rect x="42" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
+          <rect x="66" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
+          <circle cx="75" cy="16" r="5.5" fill="#FED90F" stroke-width="1.8" />
+          <rect x="8" y="20" width="110" height="29" rx="13" fill="#FF7EB6" />
+          <rect x="109" y="26" width="8" height="8" rx="3" fill="#FED90F" stroke-width="1.8" />
+          <circle cx="32" cy="49" r="11" fill="#1E293B" />
+          <circle cx="32" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
+          <circle cx="94" cy="49" r="11" fill="#1E293B" />
+          <circle cx="94" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
+        </g>
+      </g>
+
+      <!-- 右側台灣黃色Q版街車檔車（放大版） -->
+      <g transform="translate(860, 512) scale(1.55)">
+        <g class="anim-moto-idle" stroke="#111827" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M52 48 L36 53 L10 43 L13 38 L37 47 L53 43 Z" fill="#94A3B8" />
+          <line x1="46" y1="47" x2="22" y2="54" stroke="#111827" stroke-width="5" />
+          <circle cx="22" cy="54" r="13" fill="#1E293B" />
+          <circle cx="22" cy="54" r="6.5" fill="#E2E8F0" stroke-width="2" />
+          <circle cx="22" cy="54" r="2.5" fill="#FED90F" stroke-width="1.6" />
+          <circle cx="88" cy="54" r="13" fill="#1E293B" />
+          <circle cx="88" cy="54" r="6.5" fill="#E2E8F0" stroke-width="2" />
+          <circle cx="88" cy="54" r="3" fill="#FED90F" stroke-width="1.6" />
+          <line x1="72" y1="22" x2="88" y2="54" stroke="#CBD5E1" stroke-width="5.5" />
+          <line x1="72" y1="22" x2="88" y2="54" stroke="#111827" stroke-width="2" />
+          <path d="M77 42 Q88 37 98 44" fill="none" stroke="#FED90F" stroke-width="4" />
+          <rect x="44" y="34" width="22" height="17" rx="4" fill="#CBD5E1" />
+          <line x1="47" y1="39" x2="63" y2="39" stroke-width="2" />
+          <line x1="47" y1="44" x2="63" y2="44" stroke-width="2" />
+          <path d="M13 27 L34 29 L32 36 L11 34 Z" fill="#FED90F" />
+          <path d="M26 28 Q38 32 48 28 L48 34 L26 34 Z" fill="#1E293B" />
+          <path d="M46 29 C48 18, 66 17, 73 25 L68 34 L47 34 Z" fill="#FED90F" />
+          <path d="M51 24 Q61 21 68 25" fill="none" stroke="#FFFFFF" stroke-width="2.2" />
+          <circle cx="78" cy="25" r="5.5" fill="#FEF08A" />
+          <path d="M68 21 L64 14 L59 13" fill="none" stroke="#111827" stroke-width="3" />
+          <path d="M38 27 L47 13 L57 16 L48 29 Z" fill="#FF5E3A" />
+          <path d="M51 16 L66 21" fill="none" stroke="#FED90F" stroke-width="4.5" />
+          <path d="M41 28 L52 36 L47 47" fill="none" stroke="#2563EB" stroke-width="5" />
+          <circle cx="53" cy="6" r="8.5" fill="#FF7EB6" />
+          <path d="M55 3 L61 4 L60 9 L54 8 Z" fill="#BAE6FD" stroke-width="2" />
+        </g>
+      </g>
+    </svg>
+
+    <!-- 封面中央遊戲標題舞台 -->
+    <div class="cover-stage-card">
+      <div class="cover-emblem-row">
+        <span class="hero-badge">🇹🇼 交通部 115 年官方題庫 × 標誌圖鑑</span>
+      </div>
+
+      <div class="cover-logo-box">
+        <span class="cover-logo-text">《駕照別忘光！》</span>
+      </div>
+
+      <h1 class="cover-slogan">
+        我不當三寶，<br />
+        <span class="slogan-highlight">交通規則、號誌</span>通通記心上！
+      </h1>
+
+      <button type="button" class="btn btn-pink cover-enter-btn" id="enterSiteBtn">
+        🚀 進入網站
+      </button>
+    </div>
+  </div>
+
   <!-- 頂部可愛卡通導覽列 -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="#home" class="brand" data-page="home">
+      <a href="#cover" class="brand" id="openCoverBrandBtn" title="回到遊戲封面">
         <span class="brand-icon" aria-hidden="true">
           <svg viewBox="0 0 52 52" width="38" height="38">
             <rect x="11" y="4" width="30" height="44" rx="11" fill="#1E293B" stroke="#111827" stroke-width="3"/>
@@ -36,11 +212,7 @@
       </button>
 
       <nav class="nav-links" id="navLinks">
-        <button type="button" class="nav-btn active" data-page="home">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/></svg>
-          首頁
-        </button>
-        <button type="button" class="nav-btn" data-page="signs">
+        <button type="button" class="nav-btn active" data-page="signs">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,3 22,20 2,20"/><line x1="12" y1="9" x2="12" y2="14"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>
           標誌圖鑑
         </button>
@@ -86,287 +258,8 @@
   </header>
 
   <main class="main-content">
-    <!-- ==================== 1. 首頁 ==================== -->
-    <section id="page-home" class="page-section active">
-      <div class="container">
-        <div class="hero-card">
-          <div class="hero-text">
-            <span class="hero-badge">🇹🇼 完整收錄交通部 115 年逾 1,660 題官方題庫</span>
-            <h1>D'oh! 考到駕照後就忘光了嗎？<br /><span class="highlight">《駕照別忘光！》</span>交通知識大挑戰</h1>
-            <p class="hero-desc">
-              別再看密密麻麻的 PDF 題庫看到想睡覺！我們把交通部官方<strong>機車題庫</strong>、<strong>汽車題庫</strong>與<strong>危險感知題</strong>變成好玩的
-              <strong>3D 翻牌記憶卡</strong>、<strong>考照口訣懶人包</strong>與<strong>關卡大冒險</strong>，邊玩邊把法規記牢！
-            </p>
-            <div class="hero-actions">
-              <button type="button" class="btn btn-yellow btn-lg" data-goto="study">📚 翻牌趣味讀題庫</button>
-              <button type="button" class="btn btn-pink btn-lg" data-goto="game">🎮 挑戰官方題庫闖關！</button>
-            </div>
-          </div>
-
-          <div class="hero-visual">
-            <svg viewBox="0 0 470 330" class="hero-svg" role="img" aria-label="台灣街道與汽機車交通場景插畫">
-              <rect x="3" y="3" width="464" height="324" rx="26" fill="#7CC4FA" stroke="#111827" stroke-width="5" />
-              <!-- 可愛微笑太陽 -->
-              <g transform="translate(415, 44)">
-                <g class="anim-sun-spin">
-                  <circle cx="0" cy="0" r="22" fill="#FED90F" stroke="#111827" stroke-width="3.5"/>
-                  <line x1="0" y1="-29" x2="0" y2="-25" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
-                  <line x1="0" y1="25" x2="0" y2="29" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
-                  <line x1="-29" y1="0" x2="-25" y2="0" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
-                  <line x1="25" y1="0" x2="29" y2="0" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
-                </g>
-                <circle cx="-6" cy="-3" r="2.2" fill="#111827"/>
-                <circle cx="6" cy="-3" r="2.2" fill="#111827"/>
-                <path d="M-5 4 Q0 9 5 4" fill="none" stroke="#111827" stroke-width="2.4" stroke-linecap="round"/>
-                <circle cx="-10" cy="2" r="2.5" fill="#FF7EB6" opacity="0.85"/>
-                <circle cx="10" cy="2" r="2.5" fill="#FF7EB6" opacity="0.85"/>
-              </g>
-
-              <!-- 可愛蓬鬆白雲 -->
-              <g fill="#FFFFFF" stroke="#111827" stroke-width="3.8" stroke-linejoin="round" class="anim-cloud-drift">
-                <path d="M44 62 C32 62 26 50 36 42 C38 28 58 24 68 34 C78 22 102 26 104 42 C116 44 118 62 102 62 Z" />
-                <path d="M275 54 C265 54 261 44 270 38 C273 26 291 24 298 33 C307 24 326 28 328 40 C337 43 335 54 324 54 Z" />
-              </g>
-
-              <!-- 街邊可愛建築 -->
-              <g stroke="#111827" stroke-width="3.8" stroke-linejoin="round">
-                <rect x="18" y="124" width="66" height="92" rx="8" fill="#FF9ECE" />
-                <rect x="30" y="138" width="16" height="18" rx="4" fill="#FEF08A" />
-                <rect x="54" y="138" width="16" height="18" rx="4" fill="#BAE6FD" />
-                <rect x="30" y="166" width="16" height="18" rx="4" fill="#BAE6FD" />
-                <rect x="54" y="166" width="16" height="18" rx="4" fill="#FEF08A" />
-
-                <rect x="84" y="102" width="58" height="114" rx="8" fill="#FED90F" />
-                <rect x="96" y="118" width="14" height="16" rx="3" fill="#FFFFFF" />
-                <rect x="118" y="118" width="14" height="16" rx="3" fill="#FFFFFF" />
-                <rect x="96" y="146" width="14" height="16" rx="3" fill="#FFFFFF" />
-                <rect x="118" y="146" width="14" height="16" rx="3" fill="#FFFFFF" />
-
-                <rect x="318" y="116" width="74" height="100" rx="10" fill="#6EE7B7" />
-                <rect x="331" y="134" width="18" height="18" rx="4" fill="#FEF08A" />
-                <rect x="359" y="134" width="18" height="18" rx="4" fill="#FFFFFF" />
-                <g transform="translate(355, 86)">
-                  <g class="anim-donut-bob">
-                    <circle cx="0" cy="0" r="25" fill="#FBBF24" />
-                    <path d="M-21 -3 C-20 -18, 20 -18, 21 -3 C21 3, 17 4, 14 1 C11 -2, 8 5, 4 4 C0 3, -2 -1, -6 3 C-10 6, -13 0, -16 2 C-19 4, -21 2, -21 -3 Z" fill="#FF7EB6" />
-                    <circle cx="0" cy="0" r="7.5" fill="#7CC4FA" />
-                    <path d="M-13 -12 Q-7 -16 0 -15" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
-                    <circle cx="-9" cy="-6" r="1.8" fill="#111827" stroke="none"/>
-                    <circle cx="9" cy="-6" r="1.8" fill="#111827" stroke="none"/>
-                  </g>
-                </g>
-
-                <rect x="392" y="140" width="58" height="76" rx="8" fill="#FDBA74" />
-                <rect x="406" y="156" width="28" height="22" rx="4" fill="#FFFFFF" />
-              </g>
-
-              <rect x="3" y="214" width="464" height="16" fill="#4ADE80" stroke="#111827" stroke-width="4" />
-              <rect x="3" y="228" width="464" height="14" fill="#E2E8F0" stroke="#111827" stroke-width="4" />
-              <rect x="3" y="242" width="464" height="85" fill="#334155" stroke="#111827" stroke-width="4" />
-
-              <rect x="154" y="246" width="10" height="77" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" />
-              <g fill="#FFFFFF" stroke="#111827" stroke-width="2.5">
-                <rect x="178" y="249" width="15" height="72" rx="3" />
-                <rect x="203" y="249" width="15" height="72" rx="3" />
-                <rect x="228" y="249" width="15" height="72" rx="3" />
-                <rect x="253" y="249" width="15" height="72" rx="3" />
-              </g>
-
-              <rect x="12" y="279" width="130" height="4.5" fill="#FED90F" stroke="#111827" stroke-width="1.5" />
-              <rect x="12" y="287" width="130" height="4.5" fill="#FED90F" stroke="#111827" stroke-width="1.5" />
-              <rect x="282" y="279" width="174" height="4.5" fill="#FED90F" stroke="#111827" stroke-width="1.5" />
-              <rect x="282" y="287" width="174" height="4.5" fill="#FED90F" stroke="#111827" stroke-width="1.5" />
-
-              <g stroke="#111827" stroke-width="3.5">
-                <rect x="150" y="106" width="8" height="122" fill="#94A3B8" />
-                <rect x="134" y="80" width="40" height="92" rx="14" fill="#FED90F" />
-                <circle cx="154" cy="100" r="9.5" fill="#EF4444" class="hero-tl-red" />
-                <circle cx="154" cy="126" r="9.5" fill="#FACC15" class="hero-tl-yellow" />
-                <circle cx="154" cy="152" r="9.5" fill="#22C55E" class="hero-tl-green" />
-              </g>
-
-              <g stroke="#111827" stroke-width="3.5" stroke-linejoin="round">
-                <rect x="290" y="152" width="7" height="76" fill="#94A3B8" />
-                <polygon points="293,104 326,158 260,158" fill="#FFFFFF" stroke="#DC2626" stroke-width="6" />
-                <polygon points="293,101 329,160 257,160" fill="none" stroke="#111827" stroke-width="2.5" />
-                <circle cx="293" cy="131" r="4" fill="#111827" stroke="none" />
-                <path d="M293 136 L293 147 M286 141 L300 141 M293 147 L287 154 M293 147 L299 154" stroke="#111827" stroke-width="3" stroke-linecap="round" />
-              </g>
-
-              <!-- 粉紅可愛圓潤轎車 -->
-              <g transform="translate(20, 220)">
-                <g class="anim-vehicle-idle" stroke="#111827" stroke-width="3.5" stroke-linejoin="round">
-                  <path d="M24 23 C28 6, 40 4, 62 4 C84 4, 94 6, 100 23 Z" fill="#FF9ECE" />
-                  <rect x="42" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.5" />
-                  <rect x="66" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.5" />
-                  <circle cx="75" cy="16" r="5.5" fill="#FED90F" stroke-width="2" />
-                  <rect x="8" y="20" width="110" height="29" rx="13" fill="#FF7EB6" />
-                  <rect x="109" y="26" width="8" height="8" rx="3" fill="#FED90F" stroke-width="2" />
-                  <circle cx="32" cy="49" r="11" fill="#1E293B" />
-                  <circle cx="32" cy="49" r="4.5" fill="#FFFFFF" stroke-width="2" />
-                  <circle cx="94" cy="49" r="11" fill="#1E293B" />
-                  <circle cx="94" cy="49" r="4.5" fill="#FFFFFF" stroke-width="2" />
-                </g>
-              </g>
-
-              <!-- 台灣黃色Q版街車檔車 -->
-              <g transform="translate(320, 214)">
-                <g class="anim-moto-idle" stroke="#111827" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
-                  <path d="M52 48 L36 53 L10 43 L13 38 L37 47 L53 43 Z" fill="#94A3B8" />
-                  <line x1="46" y1="47" x2="22" y2="54" stroke="#111827" stroke-width="5" />
-                  <circle cx="22" cy="54" r="13" fill="#1E293B" />
-                  <circle cx="22" cy="54" r="6.5" fill="#E2E8F0" stroke-width="2.2" />
-                  <circle cx="22" cy="54" r="2.5" fill="#FED90F" stroke-width="1.8" />
-                  <circle cx="88" cy="54" r="13" fill="#1E293B" />
-                  <circle cx="88" cy="54" r="6.5" fill="#E2E8F0" stroke-width="2.2" />
-                  <circle cx="88" cy="54" r="3" fill="#FED90F" stroke-width="1.8" />
-                  <line x1="72" y1="22" x2="88" y2="54" stroke="#CBD5E1" stroke-width="5.5" />
-                  <line x1="72" y1="22" x2="88" y2="54" stroke="#111827" stroke-width="2" />
-                  <path d="M77 42 Q88 37 98 44" fill="none" stroke="#FED90F" stroke-width="4" />
-                  <rect x="44" y="34" width="22" height="17" rx="4" fill="#CBD5E1" />
-                  <line x1="47" y1="39" x2="63" y2="39" stroke-width="2" />
-                  <line x1="47" y1="44" x2="63" y2="44" stroke-width="2" />
-                  <path d="M13 27 L34 29 L32 36 L11 34 Z" fill="#FED90F" />
-                  <path d="M26 28 Q38 32 48 28 L48 34 L26 34 Z" fill="#1E293B" />
-                  <path d="M46 29 C48 18, 66 17, 73 25 L68 34 L47 34 Z" fill="#FED90F" />
-                  <path d="M51 24 Q61 21 68 25" fill="none" stroke="#FFFFFF" stroke-width="2.2" />
-                  <circle cx="78" cy="25" r="5.5" fill="#FEF08A" />
-                  <path d="M68 21 L64 14 L59 13" fill="none" stroke="#111827" stroke-width="3" />
-                  <path d="M38 27 L47 13 L57 16 L48 29 Z" fill="#FF5E3A" />
-                  <path d="M51 16 L66 21" fill="none" stroke="#FED90F" stroke-width="4.5" />
-                  <path d="M41 28 L52 36 L47 47" fill="none" stroke="#2563EB" stroke-width="5" />
-                  <circle cx="53" cy="6" r="8.5" fill="#FF7EB6" />
-                  <path d="M55 3 L61 4 L60 9 L54 8 Z" fill="#BAE6FD" stroke-width="2" />
-                </g>
-              </g>
-            </svg>
-          </div>
-        </div>
-
-        <!-- 學習儀表板摘要 -->
-        <div class="card dashboard-strip">
-          <div class="strip-head">
-            <div>
-              <h2>📊 我的學習即時儀表板</h2>
-              <p class="muted-text">學習進度、已記熟題目與必考收藏夾自動保存在瀏覽器裡，隨時繼續衝刺！</p>
-            </div>
-            <button type="button" class="btn btn-danger btn-sm" id="resetAllBtn">🔄 重置學習紀錄</button>
-          </div>
-          <div class="stats-four">
-            <div class="stat-item stat-yellow">
-              <span class="stat-label">🍩 累積學習積分</span>
-              <span class="stat-val" id="homeTotalScore">0 分</span>
-            </div>
-            <div class="stat-item stat-blue">
-              <span class="stat-label">🧠 已記熟題庫進度</span>
-              <span class="stat-val" id="homeMasteredCount">0 / 0 題</span>
-            </div>
-            <div class="stat-item stat-green">
-              <span class="stat-label">✅ 闖關答題正確率</span>
-              <span class="stat-val" id="homeAccuracy">尚未作答</span>
-            </div>
-            <div class="stat-item stat-pink">
-              <span class="stat-label">📌 待複習錯題數</span>
-              <span class="stat-val" id="homeWrongCount">0 題</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 六大功能入口卡片 -->
-        <div class="section-title-box">
-          <h2>🧭 選擇學習與挑戰單元</h2>
-          <p>先用「趣味讀題庫」翻牌速記口訣，再到「互動闖關」挑戰關卡地圖與模擬筆試！</p>
-        </div>
-
-        <div class="module-grid">
-          <article class="card module-card featured-card">
-            <span class="hot-tag">✨ 1,660+ 官方題庫</span>
-            <div class="mod-icon bg-pink-pop">
-              <svg viewBox="0 0 40 40" width="32" height="32">
-                <rect x="6" y="5" width="28" height="30" rx="6" fill="#FFFFFF" stroke="#111827" stroke-width="2.8"/>
-                <line x1="12" y1="13" x2="28" y2="13" stroke="#FF7EB6" stroke-width="3" stroke-linecap="round"/>
-                <line x1="12" y1="20" x2="28" y2="20" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
-                <line x1="12" y1="27" x2="22" y2="27" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3>1. 趣味讀題庫</h3>
-            <p>3D 翻牌記憶卡、遮答案自測刷題與考照必背數字口訣，告別枯燥死背！</p>
-            <button type="button" class="btn btn-pink btn-block" data-goto="study">開始趣味讀題 →</button>
-          </article>
-
-          <article class="card module-card featured-card">
-            <span class="hot-tag">🔥 關卡大冒險</span>
-            <div class="mod-icon bg-yellow-pop">
-              <svg viewBox="0 0 40 40" width="32" height="32">
-                <rect x="4" y="10" width="32" height="20" rx="9" fill="#FF7EB6" stroke="#111827" stroke-width="2.8"/>
-                <path d="M12 17v6M9 20h6" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
-                <circle cx="27" cy="18" r="2" fill="#FED90F"/>
-                <circle cx="30" cy="22" r="2" fill="#4ADE80"/>
-              </svg>
-            </div>
-            <h3>2. 互動闖關遊戲</h3>
-            <p>區分機車／汽車題庫！提供主題關卡地圖、筆試模擬、看意思找圖與 60 秒限時賽。</p>
-            <button type="button" class="btn btn-yellow btn-block" data-goto="game">立即開始闖關 →</button>
-          </article>
-
-          <article class="card module-card">
-            <div class="mod-icon bg-yellow-pop">
-              <svg viewBox="0 0 40 40" width="32" height="32">
-                <polygon points="20,4 36,33 4,33" fill="#FFFFFF" stroke="#DC2626" stroke-width="4" stroke-linejoin="round"/>
-                <line x1="20" y1="14" x2="20" y2="23" stroke="#111827" stroke-width="3.5" stroke-linecap="round"/>
-                <circle cx="20" cy="28" r="2" fill="#111827"/>
-              </svg>
-            </div>
-            <h3>3. 交通標誌圖鑑</h3>
-            <p>涵蓋「警告、禁制、指示、輔助」四大類台灣官方交通標誌，支援分類與關鍵字搜尋。</p>
-            <button type="button" class="btn btn-blue btn-block" data-goto="signs">進入標誌圖鑑 →</button>
-          </article>
-
-          <article class="card module-card">
-            <div class="mod-icon bg-green-pop">
-              <svg viewBox="0 0 40 40" width="32" height="32">
-                <rect x="6" y="4" width="28" height="32" rx="8" fill="#334155" stroke="#111827" stroke-width="2.5"/>
-                <line x1="18" y1="8" x2="18" y2="32" stroke="#FED90F" stroke-width="2.5"/>
-                <line x1="22" y1="8" x2="22" y2="32" stroke="#FED90F" stroke-width="2.5"/>
-              </svg>
-            </div>
-            <h3>4. 道路標線圖鑑</h3>
-            <p>圖解黃白實虛線、雙黃實線、雙白實線、停止線、枕木紋斑馬線與行車導引線規定。</p>
-            <button type="button" class="btn btn-blue btn-block" data-goto="markings">學習道路標線 →</button>
-          </article>
-
-          <article class="card module-card">
-            <div class="mod-icon bg-pink-pop">
-              <svg viewBox="0 0 40 40" width="32" height="32">
-                <rect x="11" y="3" width="18" height="34" rx="8" fill="#111827"/>
-                <circle cx="20" cy="10" r="3.5" fill="#EF4444"/>
-                <circle cx="20" cy="20" r="3.5" fill="#FED90F"/>
-                <circle cx="20" cy="30" r="3.5" fill="#4ADE80"/>
-              </svg>
-            </div>
-            <h3>5. 交通號誌教學</h3>
-            <p>完整解析基本號誌，並獨立設置「左轉燈號誌專區」與「左彎待轉區專區」互動圖解！</p>
-            <button type="button" class="btn btn-blue btn-block" data-goto="signals">認識交通號誌 →</button>
-          </article>
-
-          <article class="card module-card">
-            <div class="mod-icon bg-blue-pop">
-              <svg viewBox="0 0 40 40" width="32" height="32">
-                <path d="M10 6h20v10a10 10 0 0 1-20 0V6z" fill="#FED90F" stroke="#111827" stroke-width="2.8"/>
-                <rect x="17" y="26" width="6" height="6" fill="#FED90F" stroke="#111827" stroke-width="2.5"/>
-                <rect x="12" y="32" width="16" height="4" rx="2" fill="#111827"/>
-              </svg>
-            </div>
-            <h3>6. 學習紀錄與錯題本</h3>
-            <p>查看答題正確率、累積積分、解鎖成就徽章，並針對答錯的官方題目一鍵重新練習。</p>
-            <button type="button" class="btn btn-blue btn-block" data-goto="records">查看學習紀錄 →</button>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- ==================== 2. 交通標誌圖鑑 ==================== -->
-    <section id="page-signs" class="page-section">
+    <section id="page-signs" class="page-section active">
       <div class="container">
         <div class="page-header-banner">
           <div>
@@ -859,7 +752,10 @@
             <h1>🏆 學習紀錄與錯題複習本</h1>
             <p>追蹤你的答題正確率、解鎖成就徽章，並一鍵重練答錯的官方試題</p>
           </div>
-          <button type="button" class="btn btn-yellow" id="startWrongPracticeBtn">📝 重新練習全部錯題</button>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-yellow" id="startWrongPracticeBtn">📝 重新練習全部錯題</button>
+            <button type="button" class="btn btn-danger" id="resetAllBtn">🔄 重置全部紀錄</button>
+          </div>
         </div>
 
         <div class="stats-four mb-24">
