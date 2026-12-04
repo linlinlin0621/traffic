@@ -12,35 +12,39 @@
 <body>
   <!-- ==================== 遊戲風格全螢幕封面 ==================== -->
   <div id="gameCoverOverlay" class="game-cover-overlay" role="dialog" aria-modal="true" aria-label="駕照別忘光遊戲封面">
+    <!-- 獨立右上角微笑太陽（永遠完整顯示不被裁切） -->
+    <div class="cover-sun-widget" aria-hidden="true">
+      <svg viewBox="0 0 140 140" width="118" height="118">
+        <g transform="translate(70, 70)">
+          <g class="anim-sun-spin">
+            <circle cx="0" cy="0" r="42" fill="#FED90F" stroke="#111827" stroke-width="4.5"/>
+            <line x1="0" y1="-60" x2="0" y2="-50" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="0" y1="50" x2="0" y2="60" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="-60" y1="0" x2="-50" y2="0" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="50" y1="0" x2="60" y2="0" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="-42" y1="-42" x2="-35" y2="-35" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="35" y1="35" x2="42" y2="42" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="42" y1="-42" x2="35" y2="-35" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="-35" y1="35" x2="-42" y2="42" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
+          </g>
+          <circle cx="-12" cy="-5" r="4" fill="#111827"/>
+          <circle cx="12" cy="-5" r="4" fill="#111827"/>
+          <path d="M-10 8 Q0 18 10 8" fill="none" stroke="#111827" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="-19" cy="4" r="5" fill="#FF7EB6" opacity="0.88"/>
+          <circle cx="19" cy="4" r="5" fill="#FF7EB6" opacity="0.88"/>
+        </g>
+      </svg>
+    </div>
+
     <!-- 全畫面春田鎮街道背景插畫 -->
     <svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMax slice" class="cover-bg-svg" aria-hidden="true">
       <!-- 藍天背景 -->
       <rect width="1200" height="720" fill="#7CC4FA" />
 
-      <!-- 微笑太陽 -->
-      <g transform="translate(1070, 105)">
-        <g class="anim-sun-spin">
-          <circle cx="0" cy="0" r="46" fill="#FED90F" stroke="#111827" stroke-width="5"/>
-          <line x1="0" y1="-64" x2="0" y2="-54" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
-          <line x1="0" y1="54" x2="0" y2="64" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
-          <line x1="-64" y1="0" x2="-54" y2="0" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
-          <line x1="54" y1="0" x2="64" y2="0" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
-          <line x1="-45" y1="-45" x2="-38" y2="-38" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
-          <line x1="38" y1="38" x2="45" y2="45" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
-          <line x1="45" y1="-45" x2="38" y2="-38" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
-          <line x1="-38" y1="38" x2="-45" y2="45" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
-        </g>
-        <circle cx="-13" cy="-6" r="4.5" fill="#111827"/>
-        <circle cx="13" cy="-6" r="4.5" fill="#111827"/>
-        <path d="M-11 9 Q0 19 11 9" fill="none" stroke="#111827" stroke-width="4.5" stroke-linecap="round"/>
-        <circle cx="-21" cy="5" r="5.5" fill="#FF7EB6" opacity="0.85"/>
-        <circle cx="21" cy="5" r="5.5" fill="#FF7EB6" opacity="0.85"/>
-      </g>
-
-      <!-- 可愛蓬鬆白雲 -->
+      <!-- 可愛蓬鬆白雲（位於天空兩側，不遮擋中央標語） -->
       <g fill="#FFFFFF" stroke="#111827" stroke-width="5" stroke-linejoin="round" class="anim-cloud-drift">
-        <path d="M110 135 C85 135 72 110 92 94 C96 64 138 56 158 76 C178 52 228 60 232 94 C256 98 260 135 228 135 Z" />
-        <path d="M770 110 C750 110 742 90 760 78 C766 54 802 50 816 68 C834 50 872 58 876 82 C894 88 890 110 868 110 Z" />
+        <path d="M75 165 C50 165 37 140 57 124 C61 94 103 86 123 106 C143 82 193 90 197 124 C221 128 225 165 193 165 Z" />
+        <path d="M935 195 C915 195 907 175 925 163 C931 139 967 135 981 153 C999 135 1037 143 1041 167 C1059 173 1055 195 1033 195 Z" />
       </g>
 
       <!-- 左側街邊可愛建築 -->
@@ -117,24 +121,8 @@
         <path d="M777 395 L777 412 M766 402 L788 402 M777 412 L768 423 M777 412 L786 423" stroke="#111827" stroke-width="4.5" stroke-linecap="round" />
       </g>
 
-      <!-- 左側粉紅可愛圓潤轎車（放大版） -->
-      <g transform="translate(150, 520) scale(1.55)">
-        <g class="anim-vehicle-idle" stroke="#111827" stroke-width="3.2" stroke-linejoin="round">
-          <path d="M24 23 C28 6, 40 4, 62 4 C84 4, 94 6, 100 23 Z" fill="#FF9ECE" />
-          <rect x="42" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
-          <rect x="66" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
-          <circle cx="75" cy="16" r="5.5" fill="#FED90F" stroke-width="1.8" />
-          <rect x="8" y="20" width="110" height="29" rx="13" fill="#FF7EB6" />
-          <rect x="109" y="26" width="8" height="8" rx="3" fill="#FED90F" stroke-width="1.8" />
-          <circle cx="32" cy="49" r="11" fill="#1E293B" />
-          <circle cx="32" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
-          <circle cx="94" cy="49" r="11" fill="#1E293B" />
-          <circle cx="94" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
-        </g>
-      </g>
-
-      <!-- 右側台灣黃色Q版街車檔車（放大版） -->
-      <g transform="translate(860, 512) scale(1.55)">
+      <!-- 台灣黃色Q版街車檔車（上車道向右循環行駛） -->
+      <g class="drive-moto-loop">
         <g class="anim-moto-idle" stroke="#111827" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
           <path d="M52 48 L36 53 L10 43 L13 38 L37 47 L53 43 Z" fill="#94A3B8" />
           <line x1="46" y1="47" x2="22" y2="54" stroke="#111827" stroke-width="5" />
@@ -163,33 +151,62 @@
           <path d="M55 3 L61 4 L60 9 L54 8 Z" fill="#BAE6FD" stroke-width="2" />
         </g>
       </g>
+
+      <!-- 粉紅可愛圓潤轎車（下車道向右循環行駛） -->
+      <g class="drive-car-loop">
+        <g class="anim-vehicle-idle" stroke="#111827" stroke-width="3.2" stroke-linejoin="round">
+          <path d="M24 23 C28 6, 40 4, 62 4 C84 4, 94 6, 100 23 Z" fill="#FF9ECE" />
+          <rect x="42" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
+          <rect x="66" y="9" width="20" height="12" rx="3" fill="#BAE6FD" stroke-width="2.2" />
+          <circle cx="75" cy="16" r="5.5" fill="#FED90F" stroke-width="1.8" />
+          <rect x="8" y="20" width="110" height="29" rx="13" fill="#FF7EB6" />
+          <rect x="109" y="26" width="8" height="8" rx="3" fill="#FED90F" stroke-width="1.8" />
+          <circle cx="32" cy="49" r="11" fill="#1E293B" />
+          <circle cx="32" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
+          <circle cx="94" cy="49" r="11" fill="#1E293B" />
+          <circle cx="94" cy="49" r="4.5" fill="#FFFFFF" stroke-width="1.8" />
+        </g>
+      </g>
     </svg>
 
-    <!-- 封面中央遊戲標題舞台 -->
-    <div class="cover-stage-card">
-      <div class="cover-emblem-row">
-        <span class="hero-badge">🇹🇼 交通部 115 年官方題庫 × 標誌圖鑑</span>
+    <!-- 藍色天空區域：只保留指定標語與「進入網站」按鈕 -->
+    <div class="cover-sky-header">
+      <div class="cover-sky-card">
+        <h1 class="cover-slogan">
+          我不當三寶，<br />
+          <span class="slogan-highlight">交通規則、號誌</span>通通記心上！
+        </h1>
       </div>
 
-      <div class="cover-logo-box">
-        <span class="cover-logo-text">《駕照別忘光！》</span>
-      </div>
-
-      <h1 class="cover-slogan">
-        我不當三寶，<br />
-        <span class="slogan-highlight">交通規則、號誌</span>通通記心上！
-      </h1>
-
-      <button type="button" class="btn btn-pink cover-enter-btn" id="enterSiteBtn">
+      <button type="button" class="btn btn-pink cover-enter-btn" id="enterSiteBtn" onclick="window.enterMainSite()">
         🚀 進入網站
       </button>
     </div>
   </div>
 
+  <!-- 封面切換內嵌腳本（確保點擊「進入網站」100% 立即生效） -->
+  <script>
+    window.enterMainSite = function () {
+      var cover = document.getElementById("gameCoverOverlay");
+      if (cover) {
+        cover.classList.add("is-hidden");
+      }
+      if (typeof window.navigateTo === "function") {
+        window.navigateTo("signs");
+      }
+    };
+    window.openGameCover = function () {
+      var cover = document.getElementById("gameCoverOverlay");
+      if (cover) {
+        cover.classList.remove("is-hidden");
+      }
+    };
+  </script>
+
   <!-- 頂部可愛卡通導覽列 -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="#cover" class="brand" id="openCoverBrandBtn" title="回到遊戲封面">
+      <a href="#cover" class="brand" id="openCoverBrandBtn" onclick="window.openGameCover(); return false;" title="回到遊戲封面">
         <span class="brand-icon" aria-hidden="true">
           <svg viewBox="0 0 52 52" width="38" height="38">
             <rect x="11" y="4" width="30" height="44" rx="11" fill="#1E293B" stroke="#111827" stroke-width="3"/>
